@@ -23,22 +23,18 @@ B.Tech student in **Computer Science and Engineering at IIT Delhi**. I like buil
 | [**cache-friendly-graph-bfs**](https://github.com/atul-0490/cache-friendly-graph-bfs-col216) | The same BFS over pointer adjacency lists and over CSR. CSR is **1.5–3.7× faster** from memory layout alone. | C, Cachegrind |
 | [**low-latency-options-pricer**](https://github.com/atul-0490/low-latency-options-pricer) | Black–Scholes repricing engine for a low-latency contest: table-driven normal CDF, cache-aligned state, no allocations on the hot path, feedback-driven quoting. | C++20 |
 
-<!-- Networking: uncomment once these repositories are public.
 ### Networking
 | Project | What it is | Stack |
 |---|---|---|
 | [**raw-socket-tcp-http**](https://github.com/atul-0490/raw-socket-tcp-http-col334) | TCP/IPv4 written from scratch over raw sockets (handshake, RTO estimation, Reno fast retransmit and recovery) with an HTTP/1.1 client and server on top. | C++17, Linux |
 | [**socket-exchange-server**](https://github.com/atul-0490/socket-exchange-server-col334) | Single-threaded `kqueue` stock-exchange server with order matching and market data. Held **70,000 concurrent connections**. | Python, FreeBSD |
--->
 
-<!-- Artificial intelligence: uncomment once these repositories are public.
 ### Artificial intelligence
 | Project | What it is | Stack |
 |---|---|---|
 | [**robocup-football-agent**](https://github.com/atul-0490/robocup-football-agent-col333) | RoboCup 2D 5-a-side team: expected-value search over ball actions and a role assignment shared without communication, tuned by thousands of A/B-tested matches. | Python |
 | [**mdp-planning-q-learning**](https://github.com/atul-0490/mdp-planning-q-learning-col333) | Exact MDP planning with vectorised value iteration, plus a tabular Q-learning agent for a highway-driving simulator. | Python, NumPy |
 | [**nurse-scheduling-csp**](https://github.com/atul-0490/nurse-scheduling-csp-col333) | Nurse rostering as a CSP: backtracking with forward checking, MRV and restarts, plus local search to balance shifts. | Python |
--->
 
 ### Applications
 | Project | What it is | Stack |
